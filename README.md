@@ -2,15 +2,14 @@
 
 ## About Me
 
-I am a full-stack developer currently working for Sustainable Dublin Ohio 501(c)(3) (pending)
-as well as Columbus Running Company. A lot of my work may be stuffed behind private repositories.
+I am a Software Engineer currently working at McGraw Hill and volunteering with Sustainable Dublin Ohio 501(c)(3). A lot of my work is hidden behind private repositories.
 
-🎓 **Education:** Computer Science (Honors Program) (Choose Ohio First Scholar) - Ohio Dominican University    
-🌱 **Have Built:** Plant care application to help users optimize watering schedules
-💻 **Currently Building** Website for Sustainable Dublin Ohio a non-profit
-💡 **Interests:** Full-stack development, user-centered design, and solving real-world problems through technology
+**Education:** Computer Science (Honors Program) (Choose Ohio First Scholar) - Ohio Dominican University    
+**Have Built:** Plant care application to help users optimize watering schedules, Spotify automated playlist that changes based on weather
+**Currently Building** 
+**Current Interests:** Architecture, CI/CD, Open Source Projects
 
-## 🔧 Technologies & Tools
+## Technologies & Tools
 
 **Languages** 
 - C# .NET
@@ -19,16 +18,9 @@ as well as Columbus Running Company. A lot of my work may be stuffed behind priv
 - Python
 - C++
 
-**Concepts**
-- Relational Databases
-- Deep Learning
-- CNN/DNN Neural Networks
-- Algorithms
-- Data Analytics
+##  Featured Project
 
-## 🌟 Featured Project
-
-### 🪴 PlantCare Assistant
+###  PlantCare Assistant
 *Full-stack application helping users optimize their plant watering schedules*
 
 **Key Features:**
@@ -45,22 +37,17 @@ as well as Columbus Running Company. A lot of my work may be stuffed behind priv
 
 [🔗 View Repository](https://github.com/ShoM26/Project-Daedalus)
 
-## 🏆 What Sets Me Apart
 
-- **Academic Excellence:** Honors Program student maintaining high standards in rigorous coursework
-- **Athletic Discipline:** Competitive athlete bringing teamwork, time management, and perseverance to development
-- **Problem Solver:** Passionate about creating practical solutions that make everyday life easier
-- **Full-Stack Mindset:** Comfortable working across the entire development stack
-
-## 🎯 Currently Exploring
+## Currently Exploring
 
 - Public API usage
-- Bluetooth implementation
+- Open Source Projects
+- CI/CD
 
-## 📫 Let's Connect!
+## Let's Connect!
 
-- 💼 **LinkedIn:** (https://www.linkedin.com/in/merrick-shorter/)
-- 📧 **Email:** mlshorter17@gmail.com
+- **LinkedIn:** (https://www.linkedin.com/in/merrick-shorter/)
+- **Email:** mlshorter17@gmail.com
 
 ---
 
